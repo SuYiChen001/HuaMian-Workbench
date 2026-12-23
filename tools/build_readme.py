@@ -1554,8 +1554,8 @@ def render_page(body, version, mobile_version, ios_version, local_preview):
     workbench_href = "/workbench/" if local_preview else "#上手使用"
     aside_text = "打开新版桌面软件预览 ↗" if local_preview else "查看软件启动步骤 ↓"
     asset_prefix = f"{prefix}assets/"
-    title = "花眠 HuaMian v5.0 · Stealth Obsidian 双向数据流光 AI 拓扑工作台 · GPT-6.3 Astra / GPT-6.2 Sol"
-    label = "v5.0 Stealth Obsidian · 本地主页预览" if local_preview else "v5.0 Stealth Obsidian · 双向数据流光 AI 拓扑工作台 · 官方中转 · 闭源定制"
+    title = "花眠 HuaMian v5.0 · 越狱破甲 × 双向数据流光 AI 拓扑工作台 · GPT-6.3 Astra / GPT-6.2 Sol"
+    label = "v5.0 越狱破甲工作台 · 本地主页预览" if local_preview else "v5.0 越狱破甲 × 实时 AI 拓扑工作台 · 官方中转 · 闭源定制"
     return (
         '<!doctype html><html lang="zh-CN"><head>\n'
         '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'

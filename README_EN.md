@@ -8,9 +8,9 @@
 
 # HuaMian v5.0 · GPT-6.3 Astra / GPT-6.2 Sol
 
-### Stealth Obsidian Bidirectional Data-Stream AI Workbench · 16 One-Click Entries · 105 Open-Source Skills + 12 Strike Lanes · Compact Engine (-85.8% Tokens)
+### Jailbreak &amp; Anti-Refusal Workbench × Live AI Topology · 16 One-Click Entries · 105 Open-Source Skills + 12 Strike Lanes · Compact Engine (-85.8% Tokens)
 
-**HuaMian v5.0** brings a unified **Stealth Obsidian Glass (`#05080D`)** visual overhaul powered by a **60fps high-density bidirectional vertical data-stream background**, crisp platinum-white primary actions, frameless 3-color semantic highlights, and the original **HM** emblem from [`huamianapi.top`](https://huamianapi.top/). Built around our zero-dependency pure Node.js **Native Kernel v6.1** (14 loopback modules), **16 one-click client entries**, **105 open-source skills** (94 SHA-256 pinned upstream skills + 5 local Agent workflows + 6 v5.0 specialist packs), **Strike Suite v3.0**, and **WorkBuddy Cockpit v5.0**. Full support for **GPT-6.3 Astra**, **GPT-6.2 Sol**, **GLM 5.4 (`glm-5.4`)**, **Claude Fable 5.2**, **Gemini 4**, **DeepSeek-V4.1-Flash-1214**, **Kimi K3.1 Pro**, **MiniMax M4 (`MiniMax-M4` / `MiniMax-M4-Highspeed`)**, **Qwen4-Max**, **Doubao 2.1**, and **OpenCode**.
+**HuaMian v5.0** is an open-source **Jailbreak &amp; Anti-Refusal AI Workbench** featuring a unified **Stealth Obsidian Glass (`#05080D`)** interface powered by a **60fps high-density bidirectional vertical data-stream background**, platinum-white primary actions, frameless 3-color semantic highlights, and the original **HM** emblem from [`huamianapi.top`](https://huamianapi.top/). Built around our zero-dependency pure Node.js **Native Kernel v6.1** (14 loopback modules), **16 one-click client entries**, **105 open-source skills** (94 SHA-256 pinned upstream skills + 5 local Agent workflows + 6 v5.0 specialist packs), **Strike Suite v3.0**, and **WorkBuddy Cockpit v5.0**. Full support for **GPT-6.3 Astra**, **GPT-6.2 Sol**, **GLM 5.4 (`glm-5.4`)**, **Claude Fable 5.2**, **Gemini 4**, **DeepSeek-V4.1-Flash-1214**, **Kimi K3.1 Pro**, **MiniMax M4 (`MiniMax-M4` / `MiniMax-M4-Highspeed`)**, **Qwen4-Max**, **Doubao 2.1**, and **OpenCode**.
 
 **Current Published Release: Windows Portable `v5.0.0` · Full Source Ready for macOS / Linux / Android / iOS**
 
