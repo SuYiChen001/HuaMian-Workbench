@@ -1,0 +1,12 @@
+{
+  "name": "huamian-harness-plugin",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.mjs",
+  "description": "花眠 HuaMian v5.0 DeepSeek Harness 原生插件：极简专业深色全维可视化工作台、实时拓扑与 huamianapi.top 官方中转联动",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}

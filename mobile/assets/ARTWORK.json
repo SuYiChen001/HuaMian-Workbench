@@ -1,0 +1,45 @@
+{
+  "created": "2026-11-18",
+  "provider": "OpenAI built-in image generation",
+  "originalDimensions": {
+    "cover": "1672x941",
+    "icon": "1254x1254",
+    "avatar": "1254x1254"
+  },
+  "description": "Original noir adult character and coffee artwork created for HuaMian; no reference character images or third-party logos supplied. Generated artwork is not a claim of exclusive copyright.",
+  "processing": "Cover converted to WebP; portrait resampled; coffee icon and adaptive foreground reframed from the approved noir icon source.",
+  "files": [
+    {
+      "path": "mobile/assets/hero.webp",
+      "sha256": "b793174d760a199fbbb1bd4a681524576646f6528fbff5485a08c99ab6413833",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "mobile/assets/icon.png",
+      "sha256": "343977a89502b3fc35a5d90e6e12b476544261c3fd1a598cdd97c414cef10948",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "mobile/assets/avatar.png",
+      "sha256": "26b33e755c9acaca406f1fdbc307e542ea766ec3812f6857662cf9fb01296eb4",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "mobile/assets/launcher-foreground.png",
+      "sha256": "6153c087d5d7cdc66974fea7d749b8223d2bbe8b77e4cc05c54497e787e1c14b",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

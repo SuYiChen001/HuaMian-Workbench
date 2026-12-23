@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" fill="none">
+  <rect width="1200" height="184" rx="12" fill="#05080D" stroke="#38BDF8" stroke-opacity="0.22"/>
+  <line x1="408" y1="36" x2="408" y2="148" stroke="#1E293B" stroke-width="1"/>
+  <line x1="808" y1="36" x2="808" y2="148" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Column 1: Official Relay (#38BDF8 Electric Cyan) -->
+  <g font-family="JetBrains Mono,PingFang SC,Microsoft YaHei,sans-serif">
+    <circle cx="52" cy="58" r="4" fill="#38BDF8"/>
+    <text x="66" y="62" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1">OFFICIAL API RELAY</text>
+    <text x="48" y="102" fill="#38BDF8" font-size="25" font-weight="800">huamianapi.top</text>
+    <text x="48" y="132" fill="#94A3B8" font-size="13">国内免梯直连 · https://huamianapi.top/v1</text>
+    <text x="48" y="152" fill="#64748B" font-size="11.5">GPT-6.3 Astra / Sol · Claude / Gemini / DeepSeek</text>
+  </g>
+
+  <!-- Column 2: Official QQ Group (#FBBF24 Amber-Gold) -->
+  <g font-family="JetBrains Mono,PingFang SC,Microsoft YaHei,sans-serif">
+    <circle cx="448" cy="58" r="4" fill="#FBBF24"/>
+    <text x="462" y="62" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1">OFFICIAL COMMUNITY</text>
+    <text x="444" y="102" fill="#FBBF24" font-size="24" font-weight="800">HMAPI 交流群 · 1130740593</text>
+    <text x="444" y="132" fill="#94A3B8" font-size="13">官方 QQ 交流群 · 配置交流 · 问题答疑</text>
+    <text x="444" y="152" fill="#64748B" font-size="11.5">中转开通 · 报错排查 · 版本更新同步</text>
+  </g>
+
+  <!-- Column 3: Closed-Source Custom (#FB7185 Rose-Coral) -->
+  <g font-family="JetBrains Mono,PingFang SC,Microsoft YaHei,sans-serif">
+    <circle cx="848" cy="58" r="4" fill="#FB7185"/>
+    <text x="862" y="62" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1">BESPOKE WORKFLOW</text>
+    <text x="844" y="102" fill="#FB7185" font-size="24" font-weight="800">闭源工作流定制 ↗</text>
+    <text x="844" y="132" fill="#94A3B8" font-size="13">本机独立交付 · 专属流程定制与维护</text>
+    <text x="844" y="152" fill="#64748B" font-size="11.5">进 HMAPI 交流群 1130740593 私聊管理</text>
+  </g>
+</svg>

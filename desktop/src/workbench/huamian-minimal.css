@@ -1,0 +1,731 @@
+/* ============================================================================
+   HUAMIAN // DATA-STREAM STEALTH — Bidirectional Vertical Flow Backdrop
+   Obsidian Glass (#05080D / rgba(10,15,22,0.84)) + Platinum White CTAs (#F1F5F9)
+   + Cool Ice-Cyan Accent (#38BDF8 / #7DD3FC). Zero pure-green buttons or text.
+   ============================================================================ */
+
+:root,
+body[data-theme="v5-obsidian"],
+body {
+  --hm-deep: rgba(6, 10, 16, 0.74);
+  --hm-bg: #05080d;
+  --hm-card: rgba(9, 14, 22, 0.70);
+  --hm-card-solid: #0b1018;
+  --hm-raised: rgba(16, 24, 36, 0.80);
+  --hm-hover: rgba(24, 35, 52, 0.90);
+  --hm-inset: rgba(5, 9, 15, 0.72);
+  --hm-line: rgba(148, 163, 184, 0.14);
+  --hm-line-hi: rgba(56, 189, 248, 0.38);
+  --hm-line-dim: rgba(255, 255, 255, 0.06);
+  --hm-ink-1: #eef2f6;
+  --hm-ink-2: #94a3b8;
+  --hm-ink-3: #73859b;
+  --hm-accent: #38bdf8;
+  --hm-accent-hi: #7dd3fc;
+  --hm-cta-bg: #f1f5f9;
+  --hm-cta-hover: #ffffff;
+  --hm-cta-ink: #070b11;
+  --hm-amber: #f59e0b;
+  --hm-ok: #38bdf8;
+  --hm-warn: #f59e0b;
+  --hm-err: #f87171;
+  --hm-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --hm-mono: "JetBrains Mono", "Cascadia Mono", "SF Mono", Consolas, monospace;
+
+  /* Map all legacy tokens to Stealth Obsidian + Platinum/Cyan */
+  --bg: var(--hm-bg) !important;
+  --bg-2: var(--hm-card-solid) !important;
+  --bg-deep: #05080d !important;
+  --panel: var(--hm-card) !important;
+  --surface: var(--hm-card) !important;
+  --surface-2: var(--hm-raised) !important;
+  --card: var(--hm-card) !important;
+  --glass: var(--hm-card) !important;
+  --glass-hi: var(--hm-raised) !important;
+  --line: var(--hm-line) !important;
+  --border: var(--hm-line) !important;
+  --border-hi: var(--hm-line-hi) !important;
+  --text: var(--hm-ink-1) !important;
+  --ink: var(--hm-ink-1) !important;
+  --muted: var(--hm-ink-2) !important;
+  --dim: var(--hm-ink-3) !important;
+  --accent: var(--hm-accent) !important;
+  --accent-2: var(--hm-ink-2) !important;
+  --violet: var(--hm-accent) !important;
+  --violet-soft: var(--hm-ink-2) !important;
+  --violet-hot: var(--hm-ink-1) !important;
+  --crimson: var(--hm-ink-2) !important;
+  --crimson-soft: var(--hm-ink-2) !important;
+  --red: var(--hm-err) !important;
+  --cyan: var(--hm-accent-hi) !important;
+  --emerald: var(--hm-accent) !important;
+  --gold: var(--hm-amber) !important;
+  --amber: var(--hm-amber) !important;
+  --lv-bg: var(--hm-bg) !important;
+  --lv-panel: var(--hm-card) !important;
+  --lv-card: var(--hm-card) !important;
+  --lv-border: var(--hm-line) !important;
+  --lv-border-hi: var(--hm-line-hi) !important;
+  --lv-violet: var(--hm-accent) !important;
+  --lv-violet-soft: var(--hm-ink-2) !important;
+  --lv-crimson: var(--hm-ink-2) !important;
+  --lv-crimson-soft: var(--hm-ink-2) !important;
+  --lv-cyan: var(--hm-accent-hi) !important;
+  --lv-emerald: var(--hm-accent) !important;
+  --lv-gold: var(--hm-amber) !important;
+  --lv-text: var(--hm-ink-1) !important;
+  --lv-muted: var(--hm-ink-2) !important;
+  --lv-dim: var(--hm-ink-3) !important;
+  --font-sans: var(--hm-sans) !important;
+  --font-mono: var(--hm-mono) !important;
+}
+
+html, body {
+  background-color: var(--hm-bg) !important;
+  background-image:
+    radial-gradient(920px 440px at 50% 0%, rgba(56, 189, 248, 0.07), transparent 70%),
+    linear-gradient(rgba(148, 163, 184, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 36px 36px, 36px 36px !important;
+  color: var(--hm-ink-1) !important;
+  font: 400 14px/1.6 var(--hm-sans) !important;
+  line-break: strict;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+body::before, body::after { display: none !important; }
+em { font-style: normal !important; }
+
+/* Full-Viewport Bidirectional Vertical Data-Stream Canvas */
+.hm-stream-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+}
+
+.topbar, .shell {
+  position: relative;
+  z-index: 2;
+}
+
+/* ── 1. Topbar (Stealth Obsidian Frosted Chrome) ─────────────────────────── */
+.topbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 35 !important;
+  height: 52px !important;
+  padding: 0 24px !important;
+  background: var(--hm-deep) !important;
+  backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid var(--hm-line) !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+.topbar .brand img.logo {
+  width: 30px !important; height: 30px !important;
+  border-radius: 6px !important;
+  border: 1px solid rgba(148, 163, 184, 0.28) !important;
+  box-shadow: none !important;
+}
+.topbar .brand strong {
+  font: 700 15px/1 var(--hm-mono) !important;
+  color: var(--hm-ink-1) !important;
+  letter-spacing: 0.04em !important;
+}
+.topbar .brand strong span {
+  font: 500 11.5px/1 var(--hm-mono) !important;
+  color: var(--hm-ink-2) !important;
+  margin-left: 10px;
+}
+.top-state {
+  background: var(--hm-inset) !important;
+  border: 1px solid var(--hm-line) !important;
+  border-radius: 4px !important;
+  color: var(--hm-ink-2) !important;
+  font: 500 11.5px/1 var(--hm-mono) !important;
+  box-shadow: none !important;
+  padding: 5px 10px !important;
+}
+.top-state i {
+  width: 6px !important; height: 6px !important;
+  border-radius: 50% !important;
+  background: var(--hm-accent) !important;
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.7) !important;
+  animation: hmPulseDot 2.2s cubic-bezier(0.77, 0, 0.175, 1) infinite !important;
+}
+.top-state .version {
+  background: rgba(148, 163, 184, 0.10) !important;
+  border: 1px solid rgba(148, 163, 184, 0.22) !important;
+  color: var(--hm-ink-1) !important;
+  border-radius: 3px !important;
+  font-family: var(--hm-mono) !important;
+}
+
+/* ── 2. Top Horizontal Terminal Command Strip (Zero Occlusion Guaranteed) ── */
+.shell {
+  display: flex !important;
+  flex-direction: column !important;
+  grid-template-columns: none !important;
+  min-height: calc(100vh - 52px) !important;
+}
+
+.sidebar {
+  position: sticky !important;
+  top: 52px !important;
+  z-index: 30 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: 46px !important;
+  max-height: 52px !important;
+  flex: 0 0 auto !important;
+  padding: 0 24px !important;
+  background: var(--hm-deep) !important;
+  backdrop-filter: blur(12px) !important;
+  border-right: none !important;
+  border-bottom: 1px solid var(--hm-line) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  box-shadow: none !important;
+}
+
+.sidebar .eyebrow,
+.sidebar .sidebar-line,
+.sidebar .side-closed,
+.sidebar .side-bottom,
+.sidebar #seats { display: none !important; }
+
+.sidebar nav {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 4px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.sidebar .nav {
+  position: relative !important;
+  overflow: hidden !important;
+  width: auto !important;
+  height: 45px !important;
+  padding: 0 14px !important;
+  border: none !important;
+  border-bottom: 2px solid transparent !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--hm-ink-2) !important;
+  font: 500 13px/1 var(--hm-sans) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: color 140ms ease, border-color 140ms ease, background 140ms ease !important;
+}
+.sidebar .nav kbd {
+  display: inline-flex !important;
+  align-items: center !important;
+  font: 600 10.5px/1 var(--hm-mono) !important;
+  color: var(--hm-ink-3) !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  order: -1;
+}
+.sidebar .nav .shell-nav-icon { color: var(--hm-ink-3) !important; opacity: 0.85; }
+.sidebar .nav:hover {
+  background: rgba(148, 163, 184, 0.06) !important;
+  color: var(--hm-ink-1) !important;
+  border-color: transparent !important;
+}
+.sidebar .nav.active {
+  background: rgba(56, 189, 248, 0.07) !important;
+  color: var(--hm-ink-1) !important;
+  border-bottom-color: var(--hm-accent) !important;
+  box-shadow: none !important;
+}
+.sidebar .nav.active kbd { color: var(--hm-accent-hi) !important; }
+.sidebar .nav.active .shell-nav-icon { color: var(--hm-accent-hi) !important; opacity: 1; }
+
+.hm-bar-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.hm-bar-link {
+  font: 500 11.5px/1 var(--hm-mono);
+  color: var(--hm-ink-1);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--hm-line);
+  background: var(--hm-raised);
+  transition: border-color 140ms ease, background 140ms ease;
+}
+.hm-bar-link:hover { color: #ffffff; border-color: var(--hm-line-hi); background: var(--hm-hover); }
+.hm-topo-toggle {
+  height: 28px !important;
+  padding: 0 10px !important;
+  border-radius: 4px !important;
+  border: 1px solid var(--hm-line) !important;
+  background: var(--hm-raised) !important;
+  color: var(--hm-ink-1) !important;
+  font: 500 11.5px/1 var(--hm-mono) !important;
+  cursor: pointer;
+}
+.hm-topo-toggle:hover {
+  background: var(--hm-hover) !important;
+  border-color: var(--hm-line-hi) !important;
+  color: #ffffff !important;
+}
+
+/* ── 3. Main Content Canvas: Translucent Obsidian Glass Over Data Streams ── */
+main {
+  width: 100% !important;
+  max-width: 1280px !important;
+  margin: 0 auto !important;
+  padding: 26px 28px 64px !important;
+  background: transparent !important;
+}
+
+.v4-hud-strip,
+.v5-hud-strip,
+.closed-pitch { display: none !important; }
+
+#cc-live-ai-stage[data-hm-collapsed="true"] { display: none !important; }
+
+.vg-hero-art,
+.noir62-cover,
+.harness-feature-art,
+.hero .hero-art,
+.harness-feature-orbit,
+#cc-live-ai-stage canvas,
+#cc-live-ai-stage .lv-topo-svg,
+#cc-live-ai-stage .lv-radar-scope,
+#cc-live-ai-stage .lv-surge-arc-svg,
+#cc-live-ai-stage .lv-rl-sparkbar,
+#cc-live-ai-stage .lv-rl-cong,
+#cc-live-ai-stage .lv-lightning-layer,
+.cc-live-stage::before, .cc-live-stage::after,
+.lv-stage::before, .lv-stage::after,
+.noir62-banner::before, .noir62-banner::after,
+.strike-feature::before, .harness-feature::before {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+.vg-heading,
+.page-heading.noir62-banner,
+.harness-feature,
+.strike-feature,
+.arsenal-hero {
+  position: relative;
+  background: var(--hm-card) !important;
+  background-image: linear-gradient(135deg, rgba(56, 189, 248, 0.05) 0%, transparent 55%) !important;
+  backdrop-filter: blur(10px) !important;
+  border: 1px solid var(--hm-line) !important;
+  border-top: 1.5px solid rgba(56, 189, 248, 0.45) !important;
+  border-radius: 8px !important;
+  padding: 24px 28px !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+/* ── 4. All Cards & Panels -> Translucent Obsidian Glass ─────────────────── */
+.panel,
+.vg-card,
+.vg-panel,
+.vg-promo-strip,
+.vg-promo-block,
+.vg-recommendations,
+.vg-stats > div,
+.vg-connection,
+.upstream-skills,
+.relay-opencode,
+.relay-api-banner,
+.mcp-studio,
+.cc-toolbox,
+.newbie-closed,
+.newbie-shop,
+.community-card,
+.community-footer,
+.cc-live-stage,
+.lv-stage,
+.lv-card,
+.lv-panel,
+.lv-relay-deck,
+.lv-shield-deck,
+.lv-topo-shell,
+.lv-omni-card,
+.lv-waterfall-card,
+.arsenal-kpi,
+.strike-matrix,
+dialog {
+  background: var(--hm-card) !important;
+  background-image: none !important;
+  backdrop-filter: blur(8px) !important;
+  border: 1px solid var(--hm-line) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.vg-promo-block,
+.vg-recommendation,
+.arsenal-kpi,
+.cc-live-stage [class*="node"],
+.cc-live-stage [class*="rline"],
+.cc-live-stage [class*="pod"],
+.cc-live-stage [class*="metric"] {
+  background: var(--hm-inset) !important;
+  background-image: none !important;
+  border: 1px solid var(--hm-line-dim) !important;
+  box-shadow: none !important;
+  border-radius: 6px !important;
+}
+.vg-promo-block:hover,
+.vg-recommendation:hover,
+.arsenal-kpi:hover {
+  border-color: var(--hm-line-hi) !important;
+}
+
+/* ── 5. Typography: Crisp Platinum-White & Cool Slate (Zero Pure Green!) ── */
+h1, h2, h3, h4, strong {
+  color: var(--hm-ink-1) !important;
+  text-shadow: none !important;
+  letter-spacing: 0 !important;
+}
+h1 { font-size: 26px !important; font-weight: 700 !important; line-height: 1.25 !important; letter-spacing: -0.015em !important; }
+h2 { font-size: 17px !important; font-weight: 600 !important; line-height: 1.35 !important; }
+h3 { font-size: 14.5px !important; font-weight: 600 !important; line-height: 1.4 !important; }
+
+h1 em, h2 em, .model-title, .accent, .eyebrow.accent {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: var(--hm-ink-1) !important;
+}
+.eyebrow, .vg-kicker, .harness-feature-kicker, .strike-feature-kicker {
+  color: var(--hm-accent-hi) !important;
+  font: 600 11.5px/1.3 var(--hm-mono) !important;
+  letter-spacing: 0.06em !important;
+}
+p, .footnote, .panel-subtitle, .vg-subtle, .vg-small-note {
+  color: var(--hm-ink-2) !important;
+  line-height: 1.6 !important;
+}
+code, kbd {
+  font-family: var(--hm-mono) !important;
+  color: var(--hm-accent-hi) !important;
+}
+
+.vg-hero-chips span,
+.vg-hero-chips .chip-hot,
+.vg-pill,
+.hero-chips span,
+.harness-feature-tags span,
+.strike-feature-tags span,
+.relay-closed-points span,
+.cc-live-stage [class*="pill"],
+.cc-live-stage [class*="badge"],
+.cc-live-stage [class*="chip"],
+.cc-live-stage [class*="tag"] {
+  background: var(--hm-inset) !important;
+  background-image: none !important;
+  border: 1px solid var(--hm-line) !important;
+  color: var(--hm-ink-2) !important;
+  box-shadow: none !important;
+  border-radius: 5px !important;
+  font: 500 11.5px/1.2 var(--hm-mono) !important;
+}
+.vg-hero-chips .chip-hot {
+  border-color: rgba(56, 189, 248, 0.36) !important;
+  color: var(--hm-ink-1) !important;
+}
+
+.vg-live-dot,
+.vg-pill i,
+.mcp-dot {
+  background: var(--hm-accent) !important;
+  box-shadow: 0 0 6px rgba(56, 189, 248, 0.65) !important;
+  animation: hmPulseDot 2.2s cubic-bezier(0.77, 0, 0.175, 1) infinite !important;
+}
+
+/* ── 6. Buttons: Platinum White Primary + Stealth Slate Secondary (Zero Green!) */
+button,
+.btn,
+.relay-codex-cta,
+.vg-primary,
+.vg-secondary,
+.vg-gold-btn,
+.vg-site-button,
+.vg-promo-btn {
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  font-family: var(--hm-sans) !important;
+  font-weight: 500 !important;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease, transform 100ms ease !important;
+}
+button:active { transform: scale(0.98) !important; }
+
+button.primary,
+.vg-primary,
+.newbie-go,
+.strike-primary,
+.relay-codex-cta,
+#harness-feature-relay,
+#harness-feature-install,
+.lv-cta-primary,
+.lv-relay-cta-primary {
+  position: relative !important;
+  overflow: hidden !important;
+  background: var(--hm-cta-bg) !important;
+  background-image: none !important;
+  border: 1px solid #ffffff !important;
+  color: var(--hm-cta-ink) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 18px rgba(241, 245, 249, 0.12) !important;
+}
+button.primary:hover,
+.vg-primary:hover,
+.newbie-go:hover,
+.strike-primary:hover,
+.relay-codex-cta:hover {
+  background: var(--hm-cta-hover) !important;
+  border-color: #ffffff !important;
+  color: var(--hm-cta-ink) !important;
+}
+
+button:not(.primary):not(.nav):not(.vg-primary):not(.newbie-go):not(.strike-primary):not(.window-actions button):not(.hm-topo-toggle):not(.lv-cta-primary) {
+  background: var(--hm-raised) !important;
+  background-image: none !important;
+  border: 1px solid rgba(148, 163, 184, 0.22) !important;
+  color: var(--hm-ink-1) !important;
+}
+button:not(.primary):not(.nav):not(.vg-primary):not(.newbie-go):not(.strike-primary):not(.window-actions button):not(.hm-topo-toggle):not(.lv-cta-primary):hover {
+  background: var(--hm-hover) !important;
+  border-color: var(--hm-line-hi) !important;
+  color: #ffffff !important;
+}
+
+.arsenal-tab.active,
+.mcp-format-btn.active,
+.cc-tabs button.on,
+.pentest-lanes button.on,
+.newbie-steps button.on {
+  background: rgba(56, 189, 248, 0.10) !important;
+  border-color: var(--hm-line-hi) !important;
+  color: var(--hm-ink-1) !important;
+  box-shadow: inset 0 -2px 0 var(--hm-accent) !important;
+}
+
+/* ── 6B. Clean Frameless Colored Typography for Key Info (No Colored Boxes!) */
+.vg-card.vg-service {
+  border-top: 1.5px solid rgba(56, 189, 248, 0.36) !important;
+  border-color: var(--hm-line) !important;
+}
+
+/* Tier 1 — Official Relay Domain (huamianapi.top): Pure Electric Cyan Text */
+#vg-site,
+.vg-site-button,
+#vg-promo-site,
+#vg-hero-site,
+.harness-feature-relay-domain,
+.hm-bar-link {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #38bdf8 !important;
+  font-family: var(--hm-mono) !important;
+  font-weight: 700 !important;
+  padding-left: 0 !important;
+  padding-right: 4px !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+}
+#vg-site,
+.vg-site-button {
+  font-size: 20px !important;
+  padding: 6px 0 !important;
+}
+#vg-site span,
+.vg-site-button span { color: #7dd3fc !important; font-weight: 700 !important; }
+#vg-site:hover,
+.vg-site-button:hover,
+#vg-promo-site:hover,
+#vg-hero-site:hover,
+.hm-bar-link:hover {
+  background: transparent !important;
+  border: none !important;
+  color: #7dd3fc !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+  box-shadow: none !important;
+}
+.vg-promo-relay strong,
+.newbie-shop strong {
+  color: #38bdf8 !important;
+  font-family: var(--hm-mono) !important;
+}
+
+/* Tier 2 — Official QQ Group (HMAPI 交流群 · 1130740593): Pure Amber-Gold Text */
+#vg-community,
+[data-vg-qq],
+[data-qq],
+#newbie-groups {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #fbbf24 !important;
+  font-family: var(--hm-mono) !important;
+  font-weight: 700 !important;
+  padding: 6px 0 !important;
+  justify-content: flex-start !important;
+}
+#vg-community:hover,
+[data-vg-qq]:hover,
+[data-qq]:hover,
+#newbie-groups:hover {
+  background: transparent !important;
+  border: none !important;
+  color: #fde68a !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+  box-shadow: none !important;
+}
+
+/* Tier 3 — Closed/Custom VIP Workflow (闭源工作流定制): Pure Rose-Coral Text */
+#vg-custom,
+#vg-promo-closed,
+#vg-hero-closed,
+.vg-gold-btn,
+#newbie-closed,
+#closed-pitch-go,
+.closed-go,
+[data-harness-community] {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #fb7185 !important;
+  font-weight: 700 !important;
+  padding: 6px 0 !important;
+  justify-content: flex-start !important;
+}
+#vg-custom:hover,
+#vg-promo-closed:hover,
+#vg-hero-closed:hover,
+.vg-gold-btn:hover,
+#newbie-closed:hover,
+#closed-pitch-go:hover,
+.closed-go:hover,
+[data-harness-community]:hover {
+  background: transparent !important;
+  border: none !important;
+  color: #fda4af !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+  box-shadow: none !important;
+}
+.vg-service-links {
+  gap: 2px !important;
+}
+
+/* ── 7. Recessed Terminal Inputs & Code Wells ────────────────────────────── */
+input, select, textarea, pre {
+  background: var(--hm-inset) !important;
+  border: 1px solid var(--hm-line) !important;
+  border-radius: 6px !important;
+  color: var(--hm-ink-1) !important;
+  font-family: var(--hm-mono) !important;
+  box-shadow: none !important;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none !important;
+  border-color: var(--hm-accent) !important;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.18) !important;
+}
+
+.community-grid {
+  grid-template-columns: minmax(280px, 380px) !important;
+}
+.community-card img, #qr-large {
+  border-radius: 8px !important;
+  border: 1px solid rgba(148, 163, 184, 0.28) !important;
+}
+
+footer {
+  margin-top: 40px !important;
+  padding-top: 20px !important;
+  border-top: 1px solid var(--hm-line) !important;
+  color: var(--hm-ink-3) !important;
+  font-family: var(--hm-mono) !important;
+}
+
+/* Subtle cool-cyan edge shimmer on topbar (non-intrusive) */
+.topbar::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0; bottom: 0;
+  width: 28%;
+  height: 1.5px;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.7), rgba(241, 245, 249, 0.8), transparent);
+  transform: translateX(-110%);
+  animation: hmBusStream 4.8s linear infinite;
+}
+
+@keyframes hmBusStream {
+  0% { transform: translateX(-110%); }
+  100% { transform: translateX(380%); }
+}
+@keyframes hmPulseDot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.38; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar::after, .top-state i, .vg-live-dot, .mcp-dot {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* ── Respect Light Theme Toggle (Clean Daylight Lab) ────────────────────── */
+body[data-theme="v5-light"] {
+  --hm-deep: rgba(244, 246, 249, 0.94);
+  --hm-bg: #f6f8fb;
+  --hm-card: #ffffff;
+  --hm-card-solid: #ffffff;
+  --hm-raised: #f1f5f9;
+  --hm-hover: #e2e8f0;
+  --hm-inset: #f8fafc;
+  --hm-line: rgba(15, 23, 42, 0.10);
+  --hm-line-hi: rgba(2, 132, 199, 0.36);
+  --hm-line-dim: rgba(15, 23, 42, 0.06);
+  --hm-ink-1: #0f172a;
+  --hm-ink-2: #475569;
+  --hm-ink-3: #64748b;
+  --hm-accent: #0284c7;
+  --hm-accent-hi: #0369a1;
+  --hm-cta-bg: #0f172a;
+  --hm-cta-hover: #1e293b;
+  --hm-cta-ink: #ffffff;
+  background-image: none !important;
+}
+body[data-theme="v5-light"] .hm-stream-canvas { display: none !important; }

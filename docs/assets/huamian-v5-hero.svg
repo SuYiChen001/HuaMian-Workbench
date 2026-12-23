@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05080D"/>
+      <stop offset="55%" stop-color="#070C14"/>
+      <stop offset="100%" stop-color="#04070B"/>
+    </linearGradient>
+    <radialGradient id="cyan-glow" cx="81%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#05080D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stream-down" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="stream-up" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#22D3EE" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="top-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#E2E8F0" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" rx="14" fill="url(#bg-grad)"/>
+  <rect width="1200" height="360" rx="14" fill="url(#cyan-glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="13.5" stroke="#38BDF8" stroke-opacity="0.22"/>
+  <rect x="140" y="0" width="920" height="1.5" fill="url(#top-beam)"/>
+
+  <!-- Bidirectional vertical hacker data streams -->
+  <g opacity="0.55">
+    <line x1="36" y1="0" x2="36" y2="360" stroke="#1E293B" stroke-opacity="0.35"/>
+    <line x1="88" y1="0" x2="88" y2="360" stroke="#1E293B" stroke-opacity="0.22"/>
+    <line x1="760" y1="0" x2="760" y2="360" stroke="#1E293B" stroke-opacity="0.30"/>
+    <line x1="812" y1="0" x2="812" y2="360" stroke="#1E293B" stroke-opacity="0.25"/>
+    <line x1="864" y1="0" x2="864" y2="360" stroke="#1E293B" stroke-opacity="0.30"/>
+    <line x1="916" y1="0" x2="916" y2="360" stroke="#1E293B" stroke-opacity="0.24"/>
+    <line x1="1084" y1="0" x2="1084" y2="360" stroke="#1E293B" stroke-opacity="0.32"/>
+    <line x1="1136" y1="0" x2="1136" y2="360" stroke="#1E293B" stroke-opacity="0.28"/>
+    <line x1="1168" y1="0" x2="1168" y2="360" stroke="#1E293B" stroke-opacity="0.22"/>
+
+    <!-- Downward glowing streaks -->
+    <rect x="35" y="18" width="2" height="106" rx="1" fill="url(#stream-down)"/>
+    <circle cx="36" cy="124" r="2.2" fill="#E0F2FE"/>
+    <rect x="759" y="34" width="2" height="136" rx="1" fill="url(#stream-down)"/>
+    <circle cx="760" cy="170" r="2.4" fill="#E0F2FE"/>
+    <rect x="863" y="156" width="2" height="124" rx="1" fill="url(#stream-down)"/>
+    <circle cx="864" cy="280" r="2.2" fill="#E0F2FE"/>
+    <rect x="1083" y="24" width="2.2" height="148" rx="1" fill="url(#stream-down)"/>
+    <circle cx="1084" cy="172" r="2.6" fill="#E0F2FE"/>
+    <rect x="1167" y="110" width="1.8" height="130" rx="1" fill="url(#stream-down)"/>
+
+    <!-- Upward glowing streaks -->
+    <rect x="87" y="180" width="1.8" height="118" rx="1" fill="url(#stream-up)"/>
+    <circle cx="88" cy="180" r="2" fill="#BAE6FD"/>
+    <rect x="811" y="116" width="2" height="154" rx="1" fill="url(#stream-up)"/>
+    <circle cx="812" cy="116" r="2.4" fill="#BAE6FD"/>
+    <rect x="915" y="42" width="1.8" height="122" rx="1" fill="url(#stream-up)"/>
+    <circle cx="916" cy="42" r="2" fill="#BAE6FD"/>
+    <rect x="1135" y="168" width="2" height="142" rx="1" fill="url(#stream-up)"/>
+    <circle cx="1136" cy="168" r="2.5" fill="#BAE6FD"/>
+  </g>
+
+  <!-- Subtle vertical hex telemetry columns -->
+  <g fill="#38BDF8" fill-opacity="0.22" font-family="JetBrains Mono,Consolas,monospace" font-size="10">
+    <text x="742" y="54">0x48</text><text x="742" y="74">4D</text><text x="742" y="94">A9</text><text x="742" y="114">F2</text>
+    <text x="822" y="196">V5</text><text x="822" y="216">01</text><text x="822" y="236">E8</text><text x="822" y="256">C4</text>
+    <text x="1100" y="76">7F</text><text x="1100" y="96">B1</text><text x="1100" y="116">0A</text><text x="1100" y="136">9E</text>
+    <text x="1144" y="246">FF</text><text x="1144" y="266">38</text><text x="1144" y="286">BD</text>
+  </g>
+
+  <!-- Eyebrow pill -->
+  <rect x="64" y="44" width="328" height="28" rx="14" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.34"/>
+  <circle cx="80" cy="58" r="3.5" fill="#38BDF8"/>
+  <text x="94" y="62" fill="#BAE6FD" font-family="JetBrains Mono,Consolas,monospace" font-size="11.5" font-weight="600" letter-spacing="1.1">HUAMIAN WORKBENCH // STEALTH v5.0</text>
+
+  <!-- Main Brand Headline -->
+  <text x="64" y="132" fill="#F8FAFC" font-family="Inter,PingFang SC,Microsoft YaHei,sans-serif" font-size="48" font-weight="800" letter-spacing="-0.6">花眠 · HuaMian v5.0</text>
+  <text x="64" y="176" fill="#94A3B8" font-family="Inter,PingFang SC,Microsoft YaHei,sans-serif" font-size="18.5" font-weight="400">Stealth Obsidian 双向数据流光 AI 拓扑工作台 × 16 客户端编排 × Native Kernel v6.1</text>
+
+  <!-- Frameless 3-color key highlights (matching final approved desktop UI) -->
+  <g font-family="JetBrains Mono,PingFang SC,Consolas,monospace" font-size="14" font-weight="600">
+    <circle cx="70" cy="222" r="3.5" fill="#38BDF8"/>
+    <text x="82" y="227" fill="#38BDF8">huamianapi.top/v1</text>
+
+    <circle cx="268" cy="222" r="3.5" fill="#FBBF24"/>
+    <text x="280" y="227" fill="#FBBF24">HMAPI 交流群 · 1130740593</text>
+
+    <circle cx="536" cy="222" r="3.5" fill="#FB7185"/>
+    <text x="548" y="227" fill="#FB7185">闭源工作流定制</text>
+  </g>
+
+  <!-- Key stat badges (clean platinum / slate) -->
+  <g font-family="JetBrains Mono,Consolas,monospace" font-size="12" font-weight="600">
+    <rect x="64" y="252" width="144" height="30" rx="6" fill="#0B1220" stroke="#334155"/>
+    <text x="80" y="271" fill="#F1F5F9">105 项开源技能</text>
+
+    <rect x="218" y="252" width="142" height="30" rx="6" fill="#0B1220" stroke="#334155"/>
+    <text x="234" y="271" fill="#38BDF8">TOKEN -85.8%</text>
+
+    <rect x="370" y="252" width="148" height="30" rx="6" fill="#0B1220" stroke="#334155"/>
+    <text x="386" y="271" fill="#F1F5F9">16 一键安装入口</text>
+
+    <rect x="528" y="252" width="154" height="30" rx="6" fill="#0B1220" stroke="#334155"/>
+    <text x="544" y="271" fill="#E2E8F0">12 实战通道 + MCP</text>
+  </g>
+
+  <!-- Supported Flagship Models footer -->
+  <text x="64" y="318" fill="#64748B" font-family="JetBrains Mono,Consolas,monospace" font-size="11.5">GPT-6.3 Astra · GPT-6.2 Sol · Claude Fable 5.2 · Gemini 4 · DeepSeek-V4.1-Flash-1214 · GLM 5.4 · Kimi K3.1 Pro · MiniMax M4 · Qwen4-Max</text>
+
+  <!-- Right Emblem: Clean white geometric HM monogram inside Obsidian Glass ring -->
+  <g transform="translate(972,180)">
+    <circle r="114" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+    <circle r="90" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 7"/>
+    <rect x="-64" y="-64" width="128" height="128" rx="28" fill="#070B12" stroke="#334155" stroke-width="1.5"/>
+    <rect x="-60" y="-60" width="120" height="120" rx="24" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1"/>
+    <!-- Pure white interlocking HM geometric monogram -->
+    <g stroke="#F8FAFC" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M-32 -26 V26"/>
+      <path d="M-32 0 H-6"/>
+      <path d="M-6 -26 V26"/>
+      <path d="M-6 -24 L13 4 L32 -24"/>
+      <path d="M32 -26 V26"/>
+    </g>
+    <text x="0" y="96" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono,Consolas,monospace" font-size="10.5" letter-spacing="2">HUAMIAN // HMAPI</text>
+  </g>
+</svg>

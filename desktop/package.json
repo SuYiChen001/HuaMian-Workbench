@@ -1,0 +1,214 @@
+{
+  "name": "huamian-desktop",
+  "productName": "花眠 AI 工作台",
+  "version": "5.0.0",
+  "private": true,
+  "description": "花眠 HuaMian v5.0 · Stealth Obsidian 双向数据流光 AI 拓扑工作台 · huamianapi.top 官方中转 · 16 入口与 105 项开源技能 · 同步 GPT-6.3 Astra / GPT-6.2 Sol / Claude Fable 5.2 / Gemini 4 / GLM-5.4 / Kimi K3.1 Pro / MiniMax M4 / Qwen4-Max / DeepSeek-V4.1-Flash-1214",
+  "main": "src/main.js",
+  "author": {
+    "name": "HuaMian",
+    "email": "contact@huamianapi.top"
+  },
+  "homepage": "https://huamianapi.top/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SuYiChen001/HuaMian-Workbench.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check src/workbench/toolbox-view.js && node --check src/workbench/pack-controls.js && node --check src/workbench/newbie.js && node --check src/workbench/upstream-skills-view.js && node --check src/workbench/workbench.js && node --check src/workbench/live-visualizer.js && node --check src/shared/workbench-core.js && npm test && node --check src/main.js && node --check src/preload.js && node --check src/renderer/app.js && node --check src/lib/prompt-engine.js && node --check src/lib/beginner-install.js && node --check src/lib/gemini-seat.js && node --check src/lib/seat-packs.js && node --check src/lib/seat-runtime.js && node --check src/lib/upstream-skills.js && node --check src/lib/strike-suite.js && node --check src/lib/workbuddy-cockpit/cockpit-server.cjs && node --check src/lib/upstream-config.js && node --check src/lib/upstream-rea-runtime.js && node --check src/lib/upstream/rea-launcher.cjs && node --check src/lib/ida-toolbox.js && node --check src/lib/ida-mcp.js && node --check src/lib/huamian-kernel/model-capabilities.js && node --check src/lib/huamian-kernel/otlp-exporter.js && node --check src/lib/huamian-kernel/budget-guard.js && node --check src/lib/huamian-kernel/egress-guard.js && node --check src/lib/huamian-kernel/chaos-engine.js && node --check src/lib/huamian-kernel/middleware-pipeline.js && node --check src/lib/huamian-kernel/realtime-proxy.js && node --check src/lib/huamian-kernel/local-discovery.js && node --check src/lib/huamian-kernel/circuit-breaker.js && node --check src/lib/huamian-kernel/wire-inspector.js && node --check src/lib/huamian-kernel/session-scheduler.js && node --check src/lib/huamian-kernel/protocol-router.js && node --check src/lib/huamian-kernel/relay-link.js && node --check src/lib/huamian-kernel/index.js && node src/lib/seat-selftest.js && node scripts/run-seat-selftest.js",
+    "pack:win": "electron-builder --win portable --publish never",
+    "pack:mac": "electron-builder --mac dmg zip --publish never",
+    "pack:linux": "electron-builder --linux AppImage deb --publish never",
+    "test": "node --test --test-concurrency=4 tests/*.test.js src/lib/relay-adapter.test.js",
+    "toolbox:mcp": "node src/lib/toolbox/mcp.js",
+    "test:toolbox": "node --test tests/toolbox*.test.js",
+    "test:toolbox:ui": "node scripts/test-original-toolbox-ui.cjs",
+    "test:toolbox:packaged": "node scripts/test-packaged-toolbox.cjs",
+    "test:deepseek:ui": "node scripts/test-deepseek-ui.cjs",
+    "test:harness:ui": "node scripts/test-harness-native-ui.cjs",
+    "test:harness:desktop": "node scripts/test-harness-desktop-transport.cjs",
+    "preview:harness": "node ../tools/preview/deepseek-plugin-preview.cjs",
+    "test:upstream:ui": "node scripts/test-upstream-skills-ui.cjs",
+    "test:upstream:runtime": "node ../tools/preview/verify-upstream-runtime.cjs",
+    "test:grok:ui": "node scripts/test-grok-memory-ui.cjs",
+    "test:grok:desktop": "node scripts/test-grok-memory-desktop.cjs",
+    "gateway:prepare": "node scripts/prepare-magpie.cjs",
+    "test:gateway": "node scripts/test-visual-gateway.cjs",
+    "test:gateway:ui": "node scripts/test-visual-gateway-ui.cjs",
+    "test:mcp:desktop": "node scripts/test-workbench-mcp.cjs",
+    "test:display:ui": "node scripts/test-display-ui.cjs",
+    "test:brand:ui": "node scripts/test-brand-ui.cjs",
+    "test:routing:ui": "node scripts/test-routing-ui.cjs",
+    "test:gateway:usability": "node scripts/test-gateway-usability-ui.cjs",
+    "test:display:resilience": "node scripts/test-display-resilience.cjs"
+  },
+  "dependencies": {
+    "jsonc-parser": "3.3.1",
+    "smol-toml": "1.9.0",
+    "yaml": "2.9.0"
+  },
+  "devDependencies": {
+    "electron": "^35.7.5",
+    "electron-builder": "^26.15.3",
+    "playwright": "^1.64.0"
+  },
+  "build": {
+    "appId": "top.huamianapi.workbench",
+    "beforePack": "scripts/before-pack.cjs",
+    "productName": "花眠 AI 工作台",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json",
+      "!src/lib/toolbox/**",
+      "!src/**/*.test.js",
+      "!src/**/seat-selftest.js",
+      "!assets/icon-source.jpg",
+      "!**/*.log",
+      "!**/.env",
+      "!**/.env.*",
+      "!**/*.pem",
+      "!**/*.key",
+      "!**/*.p12",
+      "!**/*.pfx",
+      "!**/auth.json",
+      "!**/credentials.json",
+      "!**/preview-session.json",
+      "!**/credential.dpapi",
+      "!**/*.bak-*",
+      "!**/__pycache__/**",
+      "!**/*.dmp"
+    ],
+    "extraResources": [
+      {
+        "from": "work/generated-workbench-mcp",
+        "to": "workbench-mcp",
+        "filter": ["cli.cjs", "connection.cjs", "protocol.cjs"]
+      },
+      {
+        "from": "resources/legal",
+        "to": "legal",
+        "filter": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.md",
+          "OPEN_SOURCE_NOTICES.txt"
+        ]
+      },
+      {
+        "from": "resources/magpie",
+        "to": "magpie",
+        "filter": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES",
+          "*/magpie",
+          "*/magpie.exe"
+        ]
+      },
+      {
+        "from": "resources/grok-memory",
+        "to": "grok-memory",
+        "filter": [
+          "*.md",
+          "*.txt",
+          "*.json",
+          "*.tar.gz"
+        ]
+      },
+      {
+        "from": "resources/upstream-skills",
+        "to": "upstream-skills",
+        "filter": [
+          "catalog.json",
+          "*.bundle.json.gz"
+        ]
+      },
+      {
+        "from": "../tools/ida-zh-cn",
+        "to": "ida-zh-cn",
+        "filter": [
+          "plugin/**",
+          "LICENSE",
+          "NOTICE.md",
+          "VENDORED.txt"
+        ]
+      },
+      {
+        "from": "../docs",
+        "to": "public/docs",
+        "filter": [
+          "**/*",
+          "!assets/brand-header-v3.png",
+          "!assets/huamian-manga-v3.png",
+          "!assets/community-v3.png",
+          "!assets/readme-check-v3.png",
+          "!assets/workbench-mobile-v3.png",
+          "!assets/workbench-v3.png",
+          "!local-agent-skills-preview.png",
+          "!newbie-agent-skills-preview.png",
+          "!**/*.log",
+          "!**/.env",
+          "!**/.env.*",
+          "!**/*.pem",
+          "!**/*.key",
+          "!**/*.p12",
+          "!**/*.pfx",
+          "!**/auth.json",
+          "!**/credentials.json",
+          "!**/preview-session.json",
+          "!**/credential.dpapi",
+          "!**/*.bak-*",
+          "!**/__pycache__/**",
+          "!**/*.dmp"
+        ]
+      },
+      {
+        "from": "src/lib/toolbox",
+        "to": "toolbox",
+        "filter": [
+          "**/*.js",
+          "SKILL.md"
+        ]
+      }
+    ],
+    "asar": true,
+    "icon": "assets/brand-v6/icon.png",
+    "win": {
+      "icon": "assets/brand-v6/icon.ico",
+      "target": [
+        "portable"
+      ],
+      "artifactName": "HuaMian-Workbench-Windows-${version}-${arch}.${ext}",
+      "signAndEditExecutable": true,
+      "signExecutable": false
+    },
+    "mac": {
+      "icon": "assets/brand-v6/icon.png",
+      "identity": "-",
+      "signIgnore": [
+        "/Resources/magpie/"
+      ],
+      "category": "public.app-category.developer-tools",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "artifactName": "HuaMian-Workbench-macOS-${arch}-${version}.${ext}",
+      "hardenedRuntime": false
+    },
+    "linux": {
+      "icon": "assets/brand-v6/icon.png",
+      "executableName": "huamian-workbench",
+      "artifactName": "HuaMian-Workbench-Linux-${arch}-${version}.${ext}",
+      "category": "Development",
+      "target": [
+        "AppImage",
+        "deb"
+      ]
+    }
+  }
+}

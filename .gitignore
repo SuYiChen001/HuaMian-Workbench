@@ -1,0 +1,74 @@
+__pycache__/
+*.pyc
+.huamian/
+.venv/
+desktop/node_modules/
+desktop/dist/
+desktop/assets/icon-source.jpg
+_rollback_pre_gemini_20260904/
+_rollback_pre_astra_20260905/
+_gemini_test_home/
+_gemini_js_home/
+_render_title_astra.py
+
+# Local preview QA images (not release assets)
+docs/local-agent-skills-preview.png
+docs/newbie-agent-skills-preview.png
+docs/assets/brand-header-v3.png
+docs/assets/huamian-manga-v3.png
+docs/assets/community-v3.png
+docs/assets/readme-check-v3.png
+docs/assets/workbench-mobile-v3.png
+docs/assets/workbench-v3.png
+
+# Local credentials and diagnostics stay outside source control
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+auth.json
+credentials.json
+credential.dpapi
+preview-session.json
+*.log
+*.dmp
+
+# Original toolbox fixtures and transient run artifacts
+desktop/work/
+
+# Local editor backups never enter a release
+*.bak-*
+
+# Verified gateway executables are prepared at build time, never user data.
+desktop/resources/magpie/*/magpie
+desktop/resources/magpie/*/magpie.exe
+*.secret
+
+# Android/mobile build products and local signing material are never source.
+mobile/node_modules/
+mobile/www/
+mobile/work/
+mobile/dist/
+mobile/android/.gradle/
+mobile/android/.idea/
+mobile/android/local.properties
+mobile/android/**/build/
+mobile-ios/work/
+mobile-ios/dist/
+mobile-ios/build/
+mobile-ios/DerivedData/
+mobile-ios/xcuserdata/
+mobile-ios/*.xcarchive
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+*.cer
+keystore.properties
+signing.properties

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>花眠 Desktop v5.0 · GPT-6.3 Astra / GPT-6.2 Sol</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-theme="v5-obsidian">
+  <div class="window">
+    <header class="titlebar">
+      <div class="brand">
+        <span class="brand-glyph" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/></svg>
+        </span>
+        <img class="brand-art" src="../../assets/brand-v6/icon.png" alt="花眠标志">
+        <div>
+          <strong>花眠</strong>
+          <small>v5.0 // NEON OBSIDIAN</small>
+        </div>
+      </div>
+
+      <div class="titlebar-state">
+        <span class="state-pill"><i></i><span>LOCAL WORKSPACE</span></span>
+        <span class="state-pill state-pill-violet">VIOLET × CRIMSON</span>
+        <b id="clock">00:00:00</b>
+      </div>
+
+      <div class="window-actions">
+        <button id="minBtn" type="button" aria-label="最小化">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <button id="maxBtn" type="button" aria-label="最大化">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
+        </button>
+        <button id="closeBtn" type="button" aria-label="关闭">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="side-label">WORKSPACE</div>
+        <nav class="nav" aria-label="主导航">
+          <button class="nav-item is-on" type="button" data-jump="command"><span>01</span><b>指挥台</b><em>↗</em></button>
+          <button class="nav-item" type="button" data-jump="seats"><span>02</span><b>模型席位</b><em>↗</em></button>
+          <button class="nav-item" type="button" data-jump="execution"><span>03</span><b>执行中心</b><em>↗</em></button>
+          <button class="nav-item" type="button" data-jump="environment"><span>04</span><b>运行环境</b><em>↗</em></button>
+          <button class="nav-item" type="button" data-jump="activity"><span>05</span><b>活动流</b><em>↗</em></button>
+        </nav>
+
+        <div class="side-divider"></div>
+        <div class="side-label">QUICK ACCESS</div>
+        <button class="side-link" type="button" id="docsBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          <span>主页与视觉</span>
+        </button>
+        <button class="side-link" type="button" id="communityBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a5 5 0 0 1 10 0v2"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a4.5 4.5 0 0 1 5 4.5v1"/></svg>
+          <span>社群入口</span>
+        </button>
+
+        <div class="side-bottom">
+          <div class="online-dot"></div>
+          <div>
+            <strong>EXPLICIT INPUT ONLY</strong>
+            <small>Neon Obsidian · v5.0</small>
+          </div>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section class="hero" id="command">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> COMMAND CENTER // READY</div>
+            <h1>打开<br><em>工作界面</em></h1>
+            <p id="heroDetail">输入明确目标，选择工作档位，然后启动一条可持续的工作链。</p>
+            <div class="hero-actions">
+              <button class="primary-action" type="button" id="runMaxBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                <div><b>一键启动 MAX</b><small>BREAK//OPEN · 完整工作链</small></div>
+              </button>
+              <button class="ghost-action" type="button" id="checkBtn">
+                <b>验收当前工作区</b>
+                <span>↗</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="manga-signal" aria-hidden="true">
+            <div class="signal-panel"></div>
+            <img src="../../assets/brand-v6/icon.png" alt="">
+            <div class="signal-eye"><i></i></div>
+            <span class="signal-copy top">HUAMIAN // ACTIVE</span>
+            <span class="signal-copy bottom">NEON // SIGNAL</span>
+          </div>
+        </section>
+
+        <section class="panel shield-telemetry-deck" id="telemetryDeck" data-shield-state="ARMED" aria-label="内核 v6.1 实时 WebSocket、本机混合发现与自愈护盾遥测">
+          <div class="st-head">
+            <div class="st-left">
+              <div class="st-radar" aria-hidden="true">
+                <svg viewBox="0 0 56 56">
+                  <circle class="st-r-ring" cx="28" cy="28" r="24"/>
+                  <circle class="st-r-ring" cx="28" cy="28" r="14"/>
+                  <g class="st-r-sweep"><line x1="28" y1="28" x2="28" y2="4"/></g>
+                  <polygon class="st-r-core" points="28,20 35,24 35,32 28,36 21,32 21,24"/>
+                </svg>
+              </div>
+              <div>
+                <div class="eyebrow">KERNEL v6.1 // REALTIME WS, LOCAL HYBRID, PLUGIN SDK &amp; CASSETTE REPLAY</div>
+                <strong id="stHeadline">SHIELD ARMED · Plugins 2/2 · Chaos A+ · Budget $0.14/$2.00 · DLP 0 Leaks</strong>
+              </div>
+            </div>
+            <div class="st-actions">
+              <div class="st-viz-switch" role="group" aria-label="波形与散点视图切换">
+                <button type="button" class="st-viz-btn" id="stVizWave" data-st-mode="waveform" aria-pressed="true">WAVEFORM</button>
+                <button type="button" class="st-viz-btn" id="stVizScatter" data-st-mode="scatter" aria-pressed="false">SCATTER</button>
+              </div>
+              <button type="button" class="st-theme-btn" id="stThemeBtn" aria-pressed="false">LIGHT</button>
+              <span class="st-badge" id="stRateBadge">100% HEAL</span>
+              <button type="button" class="st-surge-btn" id="stSurgeBtn">激发自愈电弧</button>
+              <button type="button" class="st-diag-btn" id="stExportDiag">EXPORT DIAG</button>
+            </div>
+          </div>
+          <div class="st-pipeline" aria-label="4 阶段内核拓扑流水线">
+            <span class="st-stage active"><b>01</b> CLIENT</span>
+            <span class="st-arrow" aria-hidden="true">→</span>
+            <span class="st-stage active" id="stNodeShield"><b>02</b> KERNEL SHIELD v6.1</span>
+            <span class="st-arrow" aria-hidden="true">→</span>
+            <span class="st-stage active"><b>03</b> SKILL / MCP</span>
+            <span class="st-arrow" aria-hidden="true">→</span>
+            <span class="st-stage stream"><b>04</b> RELAY ROUTE</span>
+            <span class="st-slo-pill" id="stSloPill" data-slo="nominal"><i></i>PLUGINS 2/2 · CHAOS A+</span>
+          </div>
+          <div class="st-cache-bar" aria-label="四供应商缓存命中经济学">
+            <span class="st-cp">OpenAI <b>77%</b></span>
+            <span class="st-cp">Claude <b>88%</b></span>
+            <span class="st-cp">Gemini <b>72%</b></span>
+            <span class="st-cp">DeepSeek <b>82%</b></span>
+            <span class="st-cp saved" id="stSavedBadge">SAVED 48.2K (~$0.42) · PLUGINS 2/2 · CHAOS A+</span>
+          </div>
+          <div class="st-grid">
+            <div class="st-osc-wrap">
+              <canvas id="stOscCanvas" aria-label="令牌速度与首字延迟示波器及散点图"></canvas>
+            </div>
+            <div class="st-kpis">
+              <div class="st-kpi"><span>VELOCITY</span><strong id="stTps">168.4 tok/s</strong></div>
+              <div class="st-kpi"><span>P95 / P99 TTFT</span><strong id="stP95">162 / 286 ms</strong></div>
+              <div class="st-kpi"><span>SELF-HEALED</span><strong id="stHealed">2 / 2 · STRV 1</strong></div>
+              <div class="st-kpi"><span>TOOL / CACHE</span><strong id="stCache">FIX 2 · 48.2K SAVED</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="control-strip" id="execution">
+          <div class="panel profile-panel">
+            <div class="panel-head">
+              <span>PROFILE</span>
+              <small id="profileSummary">完整、直接、可继续</small>
+            </div>
+            <div class="segments" id="profileBar"></div>
+          </div>
+          <div class="panel channel-panel">
+            <div class="panel-head">
+              <span><b>BREAK//OPEN</b></span>
+              <small>工作通道</small>
+            </div>
+            <div class="channel-tabs" id="channelBar"></div>
+            <p id="channelHint">自动选择 · 按当前目标组织工作链</p>
+          </div>
+        </section>
+
+        <section class="target-panel panel">
+          <div class="target-title">
+            <div>
+              <div class="eyebrow">TARGET // EXPLICIT INPUT</div>
+              <h2>你要处理什么？</h2>
+            </div>
+            <span class="isolate-chip"><i aria-hidden="true"></i>只处理当前输入</span>
+          </div>
+          <textarea id="targetInput" rows="3" placeholder="输入目标、问题或要整理的文本…"></textarea>
+          <div class="target-foot">
+            <span><i></i>仅围绕当前输入组织工作内容</span>
+            <button type="button" id="clearTarget">清空输入</button>
+          </div>
+        </section>
+
+        <section class="section" id="seats">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow">MODEL SEATS // MATRIX</div>
+              <h2>多模型席位，统一工作台。</h2>
+            </div>
+            <span class="ready-count" id="readyCount">6 / 6 <small>READY</small></span>
+          </div>
+          <div class="seat-grid" id="seatGrid"></div>
+        </section>
+
+        <section class="section split-section" id="environment">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow">RUNTIME // TELEMETRY</div>
+              <h2>运行环境状态。</h2>
+            </div>
+            <button class="inline-button" type="button" id="inspectBtn">重新检查 <span>↗</span></button>
+          </div>
+          <div class="runtime-grid" id="runtimeGrid"></div>
+        </section>
+
+        <section class="section result-section" id="activity">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow">ACTIVITY // STREAM</div>
+              <h2>活动流与结果。</h2>
+            </div>
+            <button class="inline-button" type="button" id="clearLog">清空活动流 <span>↗</span></button>
+          </div>
+          <div class="result-layout">
+            <div class="activity-log" id="activityLog"></div>
+            <pre class="result-output" id="resultOutput">等待你的明确输入…</pre>
+          </div>
+        </section>
+
+        <section class="section community-section" id="community">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow">COMMUNITY // KEEP IN TOUCH</div>
+              <h2>花眠社群入口。</h2>
+            </div>
+            <p>品牌宣传和交流入口继续保留。</p>
+          </div>
+          <div class="community-grid" id="communityGrid"></div>
+        </section>
+
+        <footer>
+          <span>花眠 / GPT-6.3 ASTRA / GPT-6.2 SOL / GLM-5.4 / CLAUDE FABLE 5.2 / DeepSeek-V4.1-Flash-1214 / GEMINI 4 / KIMI K3.1 PRO / MINIMAX M4 / MINIMAX-M4-HIGHSPEED / QWEN4-MAX</span>
+          <span>BREAK//OPEN · NEON OBSIDIAN · LOCAL FIRST</span>
+          <span>v5.0</span>
+        </footer>
+      </main>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

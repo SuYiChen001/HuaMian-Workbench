@@ -1,0 +1,299 @@
+/*
+ * HuaMian v5.0 Neon Obsidian Violet / Crimson page-level skin for DeepSeek
+ * Harness. The companion panel lives in an isolated ShadowRoot; this file only
+ * styles the official Harness document while `huamian-harness-skin` is on
+ * <html>, so unloading the plugin leaves the host untouched.
+ */
+:root.huamian-harness-skin {
+  color-scheme: dark;
+  --cc-host-ink: #f8f7fc;
+  --cc-host-muted: #a19bb8;
+  --cc-host-bg: #09090b;
+  --cc-host-surface: #0e0b18;
+  --cc-host-surface-2: #151126;
+  --cc-host-line: rgba(56, 189, 248, 0.24);
+  --cc-host-violet: #38bdf8;
+  --cc-host-violet-soft: #7dd3fc;
+  --cc-host-crimson: #38bdf8;
+  --cc-host-cyan: #22d3ee;
+  --cc-host-emerald: #10b981;
+  --cc-host-focus: #7dd3fc;
+  --cc-host-control-glow: 0 0 0 1px rgba(125, 211, 252, 0.34), 0 6px 24px rgba(56, 189, 248, 0.22);
+}
+
+:root.huamian-harness-skin body {
+  /* Official DeepSeek Harness design tokens mapped to HuaMian v5.0 Theme A. */
+  --dsw-alias-bg-base: #09090b !important;
+  --dsw-alias-bg-layer-1: #0e0b18 !important;
+  --dsw-alias-bg-layer-2: #141023 !important;
+  --dsw-alias-bg-layer-3: #1b1530 !important;
+  --dsw-alias-bg-layer-4: #241c3f !important;
+  --dsw-alias-bg-module-platform: #0c0916 !important;
+  --dsw-alias-bg-overlay: #18132b !important;
+  --dsw-alias-bg-multi-select: #1d1633 !important;
+  --dsw-alias-bg-document-preview: #100d1c !important;
+  --dsw-alias-label-document-preview: #c4bdd8 !important;
+  --dsw-alias-bg-mask-1: rgba(5, 4, 10, 0.72) !important;
+  --dsw-alias-label-primary: #f8f7fc !important;
+  --dsw-alias-label-primary-bluish: #efe9ff !important;
+  --dsw-alias-label-primary-dimmed: #cec6e2 !important;
+  --dsw-alias-label-primary-inverted: #090612 !important;
+  --dsw-alias-label-secondary: #b9b1ce !important;
+  --dsw-alias-label-tertiary: #968eb0 !important;
+  --dsw-alias-label-caption: #7c7396 !important;
+  --dsw-alias-label-dimmed: #5f5778 !important;
+  --dsw-alias-label-primary-foreground: #09090b !important;
+  --dsw-alias-label-shimmer: #e0f2fe !important;
+  --dsw-alias-border-l1: rgba(56, 189, 248, 0.16) !important;
+  --dsw-alias-border-l2: rgba(56, 189, 248, 0.26) !important;
+  --dsw-alias-border-l2-darkmode-thin: rgba(56, 189, 248, 0.24) !important;
+  --dsw-alias-border-l3: rgba(125, 211, 252, 0.34) !important;
+  --dsw-alias-border-l4: rgba(56, 189, 248, 0.24) !important;
+  --dsw-alias-brand-primary: #38bdf8 !important;
+  --dsw-alias-brand-text: #e0f2fe !important;
+  --dsw-alias-brand-primary-invert: #bae6fd !important;
+  --dsw-alias-brand-primary-new-colorprimary-new-color: #7dd3fc !important;
+  --dsw-alias-button-primary-fill: #38bdf8 !important;
+  --dsw-alias-button-primary-hover: #7dd3fc !important;
+  --dsw-alias-button-primary-dimmed: #261b42 !important;
+  --dsw-alias-button-elevated-fill: #1b1530 !important;
+  --dsw-alias-button-floating-fill: #17122a !important;
+  --dsw-alias-button-floating-hover: #281e46 !important;
+  --dsw-alias-button-tool-bar-fill: rgba(56, 189, 248, 0.16) !important;
+  --dsw-alias-button-tool-bar-hover: rgba(125, 211, 252, 0.26) !important;
+  --dsw-alias-button-ghost-active-fill: rgba(56, 189, 248, 0.22) !important;
+  --dsw-alias-button-ghost-active-border: rgba(125, 211, 252, 0.44) !important;
+  --dsw-alias-switch-thumb: #f3e8ff !important;
+  --dsw-alias-interactive-bg-hover: rgba(56, 189, 248, 0.15) !important;
+  --dsw-alias-interactive-bg-active: rgba(56, 189, 248, 0.2) !important;
+  --dsw-alias-interactive-bg-hover-accent: rgba(56, 189, 248, 0.26) !important;
+  --dsw-alias-interactive-bg-hover-solid: #1e1736 !important;
+  --dsw-alias-markdown-code-block: #090712 !important;
+  --dsw-alias-markdown-code-block-banner: #130f22 !important;
+  --dsw-alias-markdown-inline-code: rgba(56, 189, 248, 0.18) !important;
+  --dsw-alias-markdown-tag: rgba(56, 189, 248, 0.18) !important;
+  --dsw-alias-markdown-citation: #231a3d !important;
+  --dsw-alias-markdown-placeholder: #161128 !important;
+  --dsw-alias-markdown-code-segment-selected: #251a44 !important;
+  --dsw-alias-markdown-code-segment-unselected: #0b0816 !important;
+  --dsw-alias-scrollbar-bg-l2: rgba(56, 189, 248, 0.34) !important;
+  --dsw-alias-scrollbar-hover-l2: rgba(125, 211, 252, 0.65) !important;
+  --dsw-specific-input-major: #110d1f !important;
+  --dsw-specific-login-input: #0c0917 !important;
+  --dsw-specific-sidebar-fill: #0b0815 !important;
+  --dsw-specific-sidebar-nav-item-active: rgba(56, 189, 248, 0.22) !important;
+  --dsw-specific-sidebar-nav-item-active-accent: rgba(56, 189, 248, 0.24) !important;
+  --dsw-specific-bubble: #17112b !important;
+  --dsw-specific-bubble-highlight: #261b47 !important;
+  --dsw-specific-selector: #151028 !important;
+  --dsw-specific-tip: #1a1431 !important;
+  --dsw-menu-surface-fill: rgba(16, 12, 28, 0.97) !important;
+  --dsw-specific-menu: var(--dsw-menu-surface-fill) !important;
+  --dsw-alias-menu-icon: #7dd3fc !important;
+  --dsw-alias-menu-group-header-fill: rgba(21, 16, 36, 0.98) !important;
+  --dsw-alias-toast-bg: #1c1534 !important;
+  --dsw-alias-toast-label: #f3e8ff !important;
+  --dsw-alias-tooltip-bg: #1b1432 !important;
+  --dsw-alias-link: #7dd3fc !important;
+  --dsw-alias-state-business-primary: #38bdf8 !important;
+  --dsw-alias-state-business-tertiary: #23173d !important;
+  --dsw-alias-state-idle-primary: #7c7396 !important;
+  --dsw-focus-ring-color: #7dd3fc !important;
+  min-height: 100vh;
+  color: var(--cc-host-ink) !important;
+  background:
+    radial-gradient(ellipse 88% 60% at 78% -10%, rgba(56, 189, 248, 0.26), transparent 64%),
+    radial-gradient(ellipse 64% 52% at 14% 92%, rgba(56, 189, 248, 0.18), transparent 70%),
+    radial-gradient(ellipse 50% 42% at 52% 48%, rgba(34, 211, 238, 0.06), transparent 72%),
+    linear-gradient(135deg, #09090b 0%, #0d0a17 50%, #090710 100%) !important;
+}
+
+:root.huamian-harness-skin body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.26;
+  background-image:
+    radial-gradient(circle at 86% 17%, rgba(125, 211, 252, 0.72) 0 1px, transparent 2px),
+    radial-gradient(circle at 69% 62%, rgba(56, 189, 248, 0.56) 0 1px, transparent 2px),
+    linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+  background-size: 560px 420px, 780px 580px, 44px 44px, 44px 44px;
+  mask-image: linear-gradient(120deg, transparent 16%, rgba(0, 0, 0, 0.68) 52%, #000);
+}
+
+/* Original wallpaper harmonized into Neon Obsidian Violet atmosphere. */
+:root.huamian-harness-skin body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background-image: var(--cc-host-artwork, none);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center right;
+  opacity: var(--cc-host-artwork-opacity, .20);
+  filter: hue-rotate(64deg) saturate(1.16) contrast(1.08) brightness(0.84);
+  mix-blend-mode: screen;
+  mask-image: linear-gradient(90deg, transparent 8%, rgba(0, 0, 0, 0.2) 28%, rgba(0, 0, 0, 0.56) 62%, #000 100%);
+}
+
+:root.huamian-harness-skin #root {
+  position: relative;
+  z-index: 1;
+}
+
+:root.huamian-harness-skin body header,
+:root.huamian-harness-skin body aside,
+:root.huamian-harness-skin body nav {
+  color: var(--cc-host-ink) !important;
+  background: linear-gradient(180deg, rgba(16, 12, 28, 0.96), rgba(9, 7, 16, 0.95)) !important;
+  border-color: var(--cc-host-line) !important;
+}
+
+:root.huamian-harness-skin body main,
+:root.huamian-harness-skin body section {
+  border-color: var(--cc-host-line) !important;
+}
+
+:root.huamian-harness-skin body :is(button, [role="button"], [role="tab"], [role="option"], [role="menuitem"]) {
+  border-color: var(--cc-host-line);
+  transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+@media (hover: hover) {
+  :root.huamian-harness-skin body :is(button, [role="button"], [role="tab"], [role="option"], [role="menuitem"]):not(:disabled):not([aria-disabled="true"]):hover {
+    border-color: rgba(125, 211, 252, 0.48);
+    box-shadow: var(--cc-host-control-glow);
+    filter: brightness(1.08);
+  }
+
+  :root.huamian-harness-skin body button[aria-label]:has(svg):not(:disabled):not([aria-disabled="true"]):hover {
+    box-shadow: inset 0 0 0 1px rgba(125, 211, 252, 0.28), 0 4px 18px rgba(56, 189, 248, 0.18);
+  }
+}
+
+:root.huamian-harness-skin body :is(button, [role="button"], [role="tab"], [role="option"], [role="menuitem"], a[href]):focus-visible {
+  outline: 2px solid var(--cc-host-focus);
+  outline-offset: 3px;
+}
+
+:root.huamian-harness-skin body :is(button, [role="button"]):not(:disabled):not([aria-disabled="true"]):active {
+  filter: brightness(0.94);
+}
+
+:root.huamian-harness-skin body :is(button, [role="tab"], [role="option"]):is([aria-pressed="true"], [aria-selected="true"], [aria-current="page"]),
+:root.huamian-harness-skin body :is(button, [role="button"])[aria-haspopup][aria-expanded="true"] {
+  background-color: var(--dsw-alias-button-ghost-active-fill);
+  border-color: var(--dsw-alias-button-ghost-active-border);
+  box-shadow: inset 0 0 0 1px rgba(125, 211, 252, 0.26);
+}
+
+:root.huamian-harness-skin body [role="switch"][aria-checked="true"] {
+  box-shadow: 0 0 0 1px rgba(233, 213, 255, 0.24), 0 0 16px rgba(56, 189, 248, 0.3);
+}
+
+:root.huamian-harness-skin body :is(button, [role="button"], [role="tab"], [role="option"], [role="menuitem"]):is(:disabled, [aria-disabled="true"]) {
+  cursor: default;
+  filter: none;
+  box-shadow: none;
+}
+
+:root.huamian-harness-skin body :is(
+  input:not(:where([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"], [type="hidden"], [type="button"], [type="submit"], [type="reset"], [type="image"])),
+  textarea,
+  select,
+  [contenteditable="true"],
+  [contenteditable="plaintext-only"]
+) {
+  color: var(--cc-host-ink) !important;
+  caret-color: var(--cc-host-violet-soft);
+  background: rgba(14, 11, 24, 0.88) !important;
+  border-color: var(--cc-host-line) !important;
+  box-shadow: inset 0 1px 10px rgba(0, 0, 0, 0.28);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+@media (hover: hover) {
+  :root.huamian-harness-skin body :is(input, textarea, select):not(:disabled):not([readonly]):hover {
+    border-color: rgba(125, 211, 252, 0.42) !important;
+  }
+}
+
+:root.huamian-harness-skin body :is(input, textarea, select, [contenteditable="true"], [contenteditable="plaintext-only"]):not(:disabled):focus-visible {
+  border-color: rgba(125, 211, 252, 0.78) !important;
+  outline: 2px solid rgba(56, 189, 248, 0.52);
+  outline-offset: 2px;
+  box-shadow: inset 0 1px 10px rgba(0, 0, 0, 0.24), 0 0 18px rgba(56, 189, 248, 0.22);
+}
+
+:root.huamian-harness-skin body :is(input, textarea, select, [contenteditable])[aria-invalid="true"] {
+  border-color: #38bdf8 !important;
+  outline-color: #38bdf8;
+}
+
+:root.huamian-harness-skin body :is(input, textarea, select):disabled {
+  color: var(--dsw-alias-label-caption) !important;
+  cursor: default;
+}
+
+:root.huamian-harness-skin body :is(input[type="checkbox"], input[type="radio"], input[type="range"]) {
+  accent-color: var(--cc-host-violet);
+}
+
+:root.huamian-harness-skin body input::placeholder,
+:root.huamian-harness-skin body textarea::placeholder {
+  color: #82799c !important;
+}
+
+:root.huamian-harness-skin body a {
+  color: var(--cc-host-violet-soft);
+}
+
+:root.huamian-harness-skin body [role="dialog"],
+:root.huamian-harness-skin body [role="menu"],
+:root.huamian-harness-skin body [role="listbox"] {
+  color: var(--cc-host-ink) !important;
+  background: linear-gradient(145deg, #161128, #0c0916) !important;
+  border-color: var(--cc-host-line) !important;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.56), 0 0 0 1px rgba(56, 189, 248, 0.24), inset 0 1px 0 rgba(233, 213, 255, 0.08) !important;
+  backdrop-filter: blur(20px) saturate(1.1);
+}
+
+:root.huamian-harness-skin body dialog::backdrop {
+  background: rgba(5, 4, 10, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+:root.huamian-harness-skin body :is([role="menu"], [role="listbox"]) [role="separator"] {
+  border-color: rgba(56, 189, 248, 0.2);
+}
+
+:root.huamian-harness-skin body pre,
+:root.huamian-harness-skin body code {
+  color: #e0f2fe;
+  background: rgba(7, 6, 11, 0.76);
+  border-color: var(--cc-host-line);
+}
+
+:root.huamian-harness-skin body ::selection {
+  color: #09090b;
+  background: var(--cc-host-violet-soft);
+}
+
+:root.huamian-harness-skin body ::-webkit-scrollbar { width: 10px; height: 10px; }
+:root.huamian-harness-skin body ::-webkit-scrollbar-track { background: rgba(7, 6, 11, 0.45); }
+:root.huamian-harness-skin body ::-webkit-scrollbar-thumb { background: rgba(56, 189, 248, 0.36); border: 3px solid transparent; background-clip: padding-box; border-radius: 99px; }
+:root.huamian-harness-skin body ::-webkit-scrollbar-thumb:hover { background: rgba(125, 211, 252, 0.68); border: 2px solid transparent; background-clip: padding-box; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root.huamian-harness-skin body::before { opacity: 0.22; }
+  :root.huamian-harness-skin body :is(button, [role="button"], [role="tab"], [role="option"], [role="menuitem"], input, textarea, select, [contenteditable]) { transition: none !important; }
+}
+
+@media (max-width: 620px) {
+  :root.huamian-harness-skin body::after { opacity: calc(var(--cc-host-artwork-opacity, .20) * 0.65); background-position: 68% center; }
+}
